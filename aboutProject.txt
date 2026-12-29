@@ -163,3 +163,6 @@ B. CSS3 Layout & Visual Techniques
 [ ] Simplilearn Certificate 2 ready: Introduction to CSS
 [ ] Optional: Pushed to GitHub (krishna1530k/techkart-ecommerce)
 [ ] Submitted to Web Designing Workshop teacher before 1st Jan 2027
+-----------------------------------------------------------------
+GitHub Repo : https://github.com/krishna1530k/techkart-ecommerce
+Live Demo   : https://krishna1530k.github.io/techkart-ecommerce/
