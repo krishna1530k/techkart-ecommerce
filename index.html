@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechKart — Dark-Mode E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Primary Amazon-Style Header -->
+  <header class="navbar">
+    <a href="#top" class="nav-logo">Tech<span>Kart</span></a>
+
+    <div class="nav-location">
+      <span class="loc-small">Deliver to Krishna</span>
+      <span class="loc-main">📍 Greater Noida 201310</span>
+    </div>
+
+    <form class="nav-search" action="#products">
+      <select aria-label="Category">
+        <option>All</option>
+        <option>Laptops</option>
+        <option>Audio</option>
+        <option>Accessories</option>
+        <option>Smartwatches</option>
+        <option>Lab Kits</option>
+      </select>
+      <input type="text" placeholder="Search laptops, earbuds, mechanical keyboards, Arduino..." />
+      <button type="submit">🔍</button>
+    </form>
+
+    <div class="nav-links">
+      <a href="#deals" class="nav-item">
+        <span class="nav-small">Hello, Student</span>
+        <span class="nav-bold">Account & Lists</span>
+      </a>
+      <a href="#footer" class="nav-item">
+        <span class="nav-small">Returns</span>
+        <span class="nav-bold">& Orders</span>
+      </a>
+      <a href="#products" class="nav-cart">
+        🛒 <span class="cart-count">3</span>
+        <span class="nav-bold">Cart</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Secondary Category Bar -->
+  <nav class="sub-nav">
+    <a href="#products">☰ All</a>
+    <a href="#deals">Today's Deals</a>
+    <a href="#products">Laptops & Coding</a>
+    <a href="#products">Audio & TWS</a>
+    <a href="#products">Keyboards & Mice</a>
+    <a href="#lab-kits">Electronics Lab Kits</a>
+    <a href="#footer">Customer Service</a>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section id="top" class="hero">
+    <div class="hero-content">
+      <span class="hero-badge">New Year Tech Sale • Up to 55% Off</span>
+      <h1>Upgrade Your Coding & Study Setup</h1>
+      <p>Laptops, mechanical keyboards, noise-cancelling audio, electronics lab kits, and desk essentials curated for B.Tech students. Free delivery across Delhi-NCR.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn-primary">Shop Best Sellers</a>
+        <a href="#deals" class="btn-secondary">Explore Deals</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Product Grid -->
+  <main id="products" class="container">
+    <h2 class="section-title">Trending Tech & Accessories</h2>
+
+    <div class="product-grid">
+
+      <!-- Product 1 -->
+      <article class="card">
+        <span class="badge-discount">-28%</span>
+        <div class="card-img">💻</div>
+        <h3 class="card-title">UltraBook 15 Pro (i5 13th Gen, 16GB RAM, 512GB SSD)</h3>
+        <p class="rating">⭐⭐⭐⭐⭐ <span>(1,284)</span></p>
+        <div class="price-row">
+          <span class="price">₹54,990</span>
+          <span class="mrp">₹76,000</span>
+        </div>
+        <p class="delivery">FREE Delivery by <strong>Tomorrow</strong></p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="card">
+        <span class="badge-discount">-45%</span>
+        <div class="card-img">🎧</div>
+        <h3 class="card-title">PulsePods ANC Wireless Earbuds — 42H Playback</h3>
+        <p class="rating">⭐⭐⭐⭐☆ <span>(3,912)</span></p>
+        <div class="price-row">
+          <span class="price">₹1,649</span>
+          <span class="mrp">₹2,999</span>
+        </div>
+        <p class="delivery">FREE Delivery on ₹499+</p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="card">
+        <span class="badge-discount">-35%</span>
+        <div class="card-img">⌨️</div>
+        <h3 class="card-title">KeyForge 75% Mechanical Keyboard (Hot-Swappable, RGB)</h3>
+        <p class="rating">⭐⭐⭐⭐⭐ <span>(640)</span></p>
+        <div class="price-row">
+          <span class="price">₹3,249</span>
+          <span class="mrp">₹4,999</span>
+        </div>
+        <p class="delivery">FREE Delivery by <strong>Thursday</strong></p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="card">
+        <span class="badge-discount">-50%</span>
+        <div class="card-img">🖱️</div>
+        <h3 class="card-title">AeroGlide Ergonomic Wireless Mouse (16000 DPI)</h3>
+        <p class="rating">⭐⭐⭐⭐☆ <span>(892)</span></p>
+        <div class="price-row">
+          <span class="price">₹1,199</span>
+          <span class="mrp">₹2,399</span>
+        </div>
+        <p class="delivery">FREE Delivery by <strong>Tomorrow</strong></p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 5 -->
+      <article class="card">
+        <span class="badge-discount">-40%</span>
+        <div class="card-img">⌚</div>
+        <h3 class="card-title">ChronoFit AMOLED Smartwatch with BT Calling</h3>
+        <p class="rating">⭐⭐⭐⭐☆ <span>(2,105)</span></p>
+        <div class="price-row">
+          <span class="price">₹2,399</span>
+          <span class="mrp">₹3,999</span>
+        </div>
+        <p class="delivery">FREE Delivery on ₹499+</p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 6 -->
+      <article class="card">
+        <span class="badge-discount">-30%</span>
+        <div class="card-img">🖥️</div>
+        <h3 class="card-title">VisionEdge 24" IPS Full HD 100Hz Monitor</h3>
+        <p class="rating">⭐⭐⭐⭐⭐ <span>(475)</span></p>
+        <div class="price-row">
+          <span class="price">₹8,399</span>
+          <span class="mrp">₹11,999</span>
+        </div>
+        <p class="delivery">FREE Delivery by <strong>Friday</strong></p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 7 -->
+      <article class="card">
+        <span class="badge-discount">-32%</span>
+        <div class="card-img">🎒</div>
+        <h3 class="card-title">Nomad 28L Waterproof Laptop Backpack (15.6")</h3>
+        <p class="rating">⭐⭐⭐⭐⭐ <span>(1,530)</span></p>
+        <div class="price-row">
+          <span class="price">₹1,699</span>
+          <span class="mrp">₹2,499</span>
+        </div>
+        <p class="delivery">FREE Delivery by <strong>Tomorrow</strong></p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 8 -->
+      <article class="card">
+        <span class="badge-discount">-25%</span>
+        <div class="card-img">🔌</div>
+        <h3 class="card-title">VoltCore 65W GaN Fast Charger (Dual USB-C)</h3>
+        <p class="rating">⭐⭐⭐⭐☆ <span>(710)</span></p>
+        <div class="price-row">
+          <span class="price">₹1,799</span>
+          <span class="mrp">₹2,399</span>
+        </div>
+        <p class="delivery">FREE Delivery on ₹499+</p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 9 -->
+      <article class="card">
+        <span class="badge-discount">-38%</span>
+        <div class="card-img">💾</div>
+        <h3 class="card-title">SpeedVault 1TB External SSD (USB 3.2 Gen 2, 1050MB/s)</h3>
+        <p class="rating">⭐⭐⭐⭐⭐ <span>(924)</span></p>
+        <div class="price-row">
+          <span class="price">₹6,199</span>
+          <span class="mrp">₹9,999</span>
+        </div>
+        <p class="delivery">FREE Delivery by <strong>Tomorrow</strong></p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 10 -->
+      <article class="card">
+        <span class="badge-discount">-42%</span>
+        <div class="card-img">🔋</div>
+        <h3 class="card-title">JuiceMax 20000mAh 22.5W Fast-Charging Power Bank</h3>
+        <p class="rating">⭐⭐⭐⭐☆ <span>(4,310)</span></p>
+        <div class="price-row">
+          <span class="price">₹1,449</span>
+          <span class="mrp">₹2,499</span>
+        </div>
+        <p class="delivery">FREE Delivery on ₹499+</p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 11 -->
+      <article class="card">
+        <span class="badge-discount">-55%</span>
+        <div class="card-img">🎙️</div>
+        <h3 class="card-title">ClearCast USB Condenser Mic for Coding Calls & Podcasts</h3>
+        <p class="rating">⭐⭐⭐⭐☆ <span>(518)</span></p>
+        <div class="price-row">
+          <span class="price">₹1,799</span>
+          <span class="mrp">₹3,999</span>
+        </div>
+        <p class="delivery">FREE Delivery by <strong>Thursday</strong></p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+      <!-- Product 12 -->
+      <article class="card">
+        <span class="badge-discount">-44%</span>
+        <div class="card-img">📱</div>
+        <h3 class="card-title">FlexStand Aluminum Adjustable Tablet & Phone Stand</h3>
+        <p class="rating">⭐⭐⭐⭐⭐ <span>(2,740)</span></p>
+        <div class="price-row">
+          <span class="price">₹559</span>
+          <span class="mrp">₹999</span>
+        </div>
+        <p class="delivery">FREE Delivery on ₹499+</p>
+        <a href="#cart-added" class="btn-cart">Add to Cart</a>
+      </article>
+
+    </div>
+
+    <!-- Deals Strip -->
+    <section id="deals" class="deals-banner">
+      <div>
+        <h2>Student Special: Extra 10% Off on First Order</h2>
+        <p>Use valid college ID at checkout for instant savings on laptops, monitors, lab kits, and accessories.</p>
+      </div>
+      <a href="#lab-kits" class="btn-primary">Claim Offer</a>
+    </section>
+
+    <!-- Second Section: Electronics Lab & Study Essentials -->
+    <section id="lab-kits" style="margin-top: 48px;">
+      <h2 class="section-title">Electronics Lab Kits & Study Essentials</h2>
+
+      <div class="product-grid">
+
+        <!-- Product 13 -->
+        <article class="card">
+          <span class="badge-discount">-30%</span>
+          <div class="card-img">🤖</div>
+          <h3 class="card-title">Arduino Uno R3 Starter Kit (Sensors, LEDs, Breadboard)</h3>
+          <p class="rating">⭐⭐⭐⭐⭐ <span>(1,120)</span></p>
+          <div class="price-row">
+            <span class="price">₹1,399</span>
+            <span class="mrp">₹1,999</span>
+          </div>
+          <p class="delivery">FREE Delivery by <strong>Tomorrow</strong></p>
+          <a href="#cart-added" class="btn-cart">Add to Cart</a>
+        </article>
+
+        <!-- Product 14 -->
+        <article class="card">
+          <span class="badge-discount">-20%</span>
+          <div class="card-img">🧮</div>
+          <h3 class="card-title">Casio-Style 991EX Scientific Calculator (552 Functions)</h3>
+          <p class="rating">⭐⭐⭐⭐⭐ <span>(6,845)</span></p>
+          <div class="price-row">
+            <span class="price">₹1,195</span>
+            <span class="mrp">₹1,495</span>
+          </div>
+          <p class="delivery">FREE Delivery by <strong>Tomorrow</strong></p>
+          <a href="#cart-added" class="btn-cart">Add to Cart</a>
+        </article>
+
+        <!-- Product 15 -->
+        <article class="card">
+          <span class="badge-discount">-36%</span>
+          <div class="card-img">💡</div>
+          <h3 class="card-title">LumiDesk LED Study Lamp (3 Color Modes, Touch Dimmer)</h3>
+          <p class="rating">⭐⭐⭐⭐☆ <span>(1,940)</span></p>
+          <div class="price-row">
+            <span class="price">₹799</span>
+            <span class="mrp">₹1,249</span>
+          </div>
+          <p class="delivery">FREE Delivery on ₹499+</p>
+          <a href="#cart-added" class="btn-cart">Add to Cart</a>
+        </article>
+
+        <!-- Product 16 -->
+        <article class="card">
+          <span class="badge-discount">-48%</span>
+          <div class="card-img">🔌</div>
+          <h3 class="card-title">ConnectPro 7-in-1 USB-C Hub (4K HDMI, USB 3.0, SD Card)</h3>
+          <p class="rating">⭐⭐⭐⭐⭐ <span>(835)</span></p>
+          <div class="price-row">
+            <span class="price">₹1,299</span>
+            <span class="mrp">₹2,499</span>
+          </div>
+          <p class="delivery">FREE Delivery by <strong>Friday</strong></p>
+          <a href="#cart-added" class="btn-cart">Add to Cart</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Pure CSS Confirmation Banner (works with #cart-added anchor) -->
+    <div id="cart-added" class="toast-msg">
+      ✅ Item added to your TechKart Cart! (Demo built with pure HTML & CSS)
+    </div>
+  </main>
+
+  <!-- Back to Top -->
+  <a href="#top" class="back-to-top">Back to top ↑</a>
+
+  <!-- Multi-Column Amazon-Style Footer -->
+  <footer id="footer" class="footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Get to Know Us</h4>
+        <ul>
+          <li><a href="#top">About TechKart</a></li>
+          <li><a href="#deals">Student Offers</a></li>
+          <li><a href="#lab-kits">Lab Kits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect with Us</h4>
+        <ul>
+          <li><a href="https://github.com/krishna1530k" target="_blank">GitHub</a></li>
+          <li><a href="#footer">Instagram</a></li>
+          <li><a href="#footer">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Let Us Help You</h4>
+        <ul>
+          <li><a href="#footer">Your Account</a></li>
+          <li><a href="#footer">Returns Centre</a></li>
+          <li><a href="#footer">Shipping Rates</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p><strong>TechKart</strong> — Web Designing Workshop Semester Project (HTML & CSS)</p>
+      <p>Submitted by <strong>Krishna Sharma</strong> • B.Tech CSE (Roll No: 2026B01010888) • ABES Engineering College</p>
+    </div>
+  </footer>
+
+</body>
+</html>

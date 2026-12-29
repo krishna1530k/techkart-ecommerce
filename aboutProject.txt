@@ -1,0 +1,165 @@
+================================================================
+PROJECT NAME: TechKart — Dark-Mode E-Commerce Storefront
+================================================================
+
+1. STUDENT & SUBMISSION DETAILS
+----------------------------------------------------------------
+Student Name   : Krishna Sharma
+Roll Number    : 2026B01010888
+Branch / Year  : B.Tech CSE (1st Year)
+College        : ABES Engineering College, Ghaziabad (AKTU)
+Subject        : Web Designing Workshop
+Certificates   : Simplilearn - Introduction to HTML
+                 Simplilearn - Introduction to CSS
+
+2. PROJECT OVERVIEW
+----------------------------------------------------------------
+TechKart is a responsive, dark-mode e-commerce website inspired
+by Amazon's layout and structure. It is built entirely using
+pure HTML5 and CSS3 (no JavaScript or backend required). The
+storefront focuses on tech gadgets and coding essentials for
+students, featuring pricing in INR (₹), product ratings,
+discounts, and a clean modern dark theme.
+
+3. TECHNOLOGIES USED
+----------------------------------------------------------------
+- HTML5 (Semantic tags: header, nav, main, section, article, footer)
+- CSS3 (CSS Variables, Flexbox, CSS Grid, Media Queries,
+        Transitions, and the :target pseudo-class)
+- Tools: Visual Studio Code, Ubuntu (WSL), Live Server, Git & GitHub
+
+4. FOLDER STRUCTURE
+----------------------------------------------------------------
+techkart-ecommerce/
+  ├── index.html          (Main webpage structure & content)
+  ├── style.css           (Styling, dark theme, grid & responsiveness)
+  └── aboutProject.txt    (Project overview & documentation)
+
+5. KEY FEATURES
+----------------------------------------------------------------
+- Sticky Amazon-Style Header: Brand logo, delivery location badge
+  (Greater Noida 201310), expandable search bar with category
+  dropdown, Account/Orders links, and Cart badge.
+- Secondary Category Bar: Scrollable quick-navigation strip for
+  Laptops, Audio, Keyboards, Electronics Lab Kits, and Deals.
+- Hero Banner: Gradient dark-mode promotional section with clear
+  call-to-action buttons.
+- Responsive Product Grid (8 Products): Displays product icons,
+  titles, star ratings, discounted prices, strikethrough MRP,
+  delivery estimates, and discount badges.
+- Interactive Hover Effects: Smooth card elevation and border
+  highlighting on hover.
+- Pure CSS Cart Notification: Clicking "Add to Cart" displays a
+  confirmation banner using the CSS :target pseudo-class.
+- Student Deals Banner & Multi-Column Footer: Includes a back-to-top
+  smooth scroll link and structured footer links.
+
+6. HOW TO RUN THE PROJECT
+----------------------------------------------------------------
+1. Open the "techkart-ecommerce" folder in VS Code.
+2. Open "index.html".
+3. Right-click inside the editor and select "Open with Live Server"
+   (or double-click index.html in File Explorer to open in a browser).
+4. Press F12 -> Toggle Device Toolbar (Ctrl + Shift + M) to test
+   mobile and tablet responsiveness.
+
+7. VIVA / EXPLANATION POINTS
+----------------------------------------------------------------
+- Why CSS Grid for products?
+  Using "grid-template-columns: repeat(auto-fill, minmax(260px, 1fr))"
+  makes product cards automatically wrap and adjust to any screen
+  size without needing extra media queries for every breakpoint.
+
+- Why Flexbox for the navbar?
+  Flexbox aligns the logo, location, search bar, and cart horizontally
+  while allowing the search bar (flex: 1) to expand smoothly and fill
+  the available space.
+
+- How does the cart confirmation work without JavaScript?
+  It uses the CSS :target pseudo-class linked to the "#cart-added"
+  anchor ID. When "Add to Cart" is clicked, the browser jumps to that
+  element and CSS changes it from display: none to display: block.
+
+- Why use CSS Custom Properties (:root variables)?
+  Storing colors like --bg-dark, --accent, and --text-main in :root
+  makes it easy to maintain a consistent dark theme and update the
+  entire site's color palette from one place.
+
+  8. DETAILED BREAKDOWN OF HTML5 & CSS3 CONCEPTS DEMONSTRATED
+----------------------------------------------------------------
+A. Semantic HTML5 Structure
+   - <header>  : Contains the primary navigation bar, logo, location,
+                 search form, account links, and cart indicator.
+   - <nav>     : Houses the secondary category navigation links.
+   - <section> : Separates the Hero banner and Student Deals banner.
+   - <main>    : Wraps the primary content (the product catalog).
+   - <article> : Represents each individual, self-contained product card.
+   - <footer>  : Holds structured link columns and project attribution.
+   - Accessibility: Uses aria-label on the category <select> dropdown
+     and proper heading hierarchy (<h1> -> <h2> -> <h3> -> <h4>).
+
+B. CSS3 Layout & Visual Techniques
+   - CSS Reset & Box Model: Global box-sizing: border-box ensures
+     padding and borders never break card or navbar widths.
+   - Sticky Positioning: .navbar uses "position: sticky; top: 0;
+     z-index: 1000;" so the header stays accessible while scrolling.
+   - Responsive Typography & Spacing: Relative units (rem) keep text
+     proportions consistent across devices.
+   - Focus States: .nav-search:focus-within highlights the entire
+     search bar with the amber accent border when typing.
+   - Gradients & Layering: Linear gradients create depth on the hero
+     and student deals banners without requiring heavy image files.
+   - Smooth Scrolling: "html { scroll-behavior: smooth; }" animates
+     jumps to #products, #deals, #footer, and the Back to Top link.
+
+9. PRODUCT CATALOG INVENTORY (8 ITEMS)
+----------------------------------------------------------------
+1. UltraBook 15 Pro (i5 13th Gen, 16GB/512GB)  - ₹54,990 (-28% off)
+2. PulsePods ANC Wireless Earbuds (42H)        - ₹1,649  (-45% off)
+3. KeyForge 75% Mechanical Keyboard (RGB)      - ₹3,249  (-35% off)
+4. AeroGlide Ergonomic Wireless Mouse          - ₹1,199  (-50% off)
+5. ChronoFit AMOLED Smartwatch (BT Calling)    - ₹2,399  (-40% off)
+6. VisionEdge 24" IPS Full HD 100Hz Monitor    - ₹8,399  (-30% off)
+7. Nomad 28L Waterproof Laptop Backpack        - ₹1,699  (-32% off)
+8. VoltCore 65W GaN Fast Charger (Dual USB-C)  - ₹1,799  (-25% off)
+
+10. COLOR PALETTE REFERENCE
+----------------------------------------------------------------
+--bg-dark      : #0f1115  (Primary page background)
+--bg-card      : #181b22  (Product card background)
+--bg-nav       : #131921  (Header & footer background)
+--bg-subnav    : #232f3e  (Category bar background)
+--accent       : #f59e0b  (Amber buttons, logo highlight, badges)
+--accent-hover : #fbbf24  (Lighter amber on hover)
+--text-main    : #f3f4f6  (High-contrast primary text)
+--text-muted   : #9ca3af  (Secondary text, MRP, ratings count)
+--border       : #2a2f3a  (Subtle card and section borders)
+--success      : #10b981  (Free delivery text & cart toast)
+
+11. CURRENT LIMITATIONS (PURE HTML & CSS SCOPE)
+----------------------------------------------------------------
+- Static Cart Counter: Because no JavaScript is used, the cart badge
+  shows a fixed count of 3 and clicking "Add to Cart" displays a
+  confirmation banner rather than dynamically summing item prices.
+- Non-Functional Search Filtering: The search bar submits to #products
+  as a layout demonstration without live backend filtering.
+- Emoji Placeholders: Product thumbnails use crisp system emojis so
+  the project loads instantaneously offline with zero broken image links.
+
+12. FUTURE ENHANCEMENTS (NEXT STEPS)
+----------------------------------------------------------------
+- Add JavaScript to power a live shopping cart (add/remove items,
+  update quantity, calculate subtotal & GST).
+- Replace emoji icons with optimized local product images (.webp/.png).
+- Implement live search and category filtering using JS array methods.
+- Add dedicated multi-page HTML views (product-details.html, cart.html).
+- Host live via GitHub Pages for a shareable portfolio URL.
+
+13. SUBMISSION CHECKLIST
+----------------------------------------------------------------
+[ ] Project files saved: index.html, style.css, aboutProject.txt
+[ ] Tested in desktop & mobile viewports (Chrome/Edge DevTools)
+[ ] Simplilearn Certificate 1 ready: Introduction to HTML
+[ ] Simplilearn Certificate 2 ready: Introduction to CSS
+[ ] Optional: Pushed to GitHub (krishna1530k/techkart-ecommerce)
+[ ] Submitted to Web Designing Workshop teacher before 1st Jan 2027
